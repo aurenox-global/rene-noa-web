@@ -204,8 +204,8 @@ body::after{
 .footer a:hover{color:var(--paper)}
 
 /* ---------- reveal genérico ---------- */
-[data-reveal].will-reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}
-[data-reveal].is-in{opacity:1;transform:none}
+[data-reveal].will-reveal{transform:translateY(30px);transition:transform .9s var(--ease);transition-delay:var(--d,0s)}
+[data-reveal].is-in{transform:none}
 [data-reveal="fade"]{transform:none}
 [data-reveal="clip"]{opacity:1;transform:none;clip-path:inset(0 0 100% 0);transition:clip-path 1.2s var(--ease)}
 [data-reveal="clip"].is-in{clip-path:inset(0 0 0 0)}
