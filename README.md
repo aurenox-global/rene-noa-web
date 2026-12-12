@@ -63,7 +63,7 @@ Respeta `prefers-reduced-motion`.
 
 ## Galería y redes
 
-- Galería masonry con 70 imágenes en `assets/img/galeria` y visor a pantalla completa (teclado, swipe, contador).
+- Galería masonry con 55 imágenes en `assets/img/galeria` y visor a pantalla completa (teclado, swipe, contador).
 - Video del taller en `assets/video/reel.mp4`.
 - Enlaces oficiales: Instagram `@noartbronze` y Facebook.
 - Todas las imágenes llevan bordes redondeados y se adaptan a PC y móvil.
