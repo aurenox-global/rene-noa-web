@@ -134,7 +134,7 @@ body::after{
 .works{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,4vw,64px) clamp(16px,2.4vw,34px)}
 .work{grid-column:span var(--span,6);position:relative}
 .work:nth-child(even){margin-top:clamp(26px,5vw,74px)}
-.work__media{position:relative;overflow:hidden;background:var(--paper-2);aspect-ratio:var(--ar,.8);border-radius:18px;clip-path:inset(0 0 100% 0 round 18px);transition:clip-path 1.1s var(--ease)}
+.work__media{position:relative;overflow:hidden;background:var(--paper-2);aspect-ratio:var(--ar,.8);border-radius:18px;clip-path:inset(0 0 0 0 round 18px);transition:clip-path 1.1s var(--ease)}
 .work.is-in .work__media{clip-path:inset(0 0 0 0 round 18px)}
 .work__media img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.4s var(--ease),filter .6s}
 .work.is-in .work__media img{transform:scale(1)}
