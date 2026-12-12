@@ -125,6 +125,8 @@
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
       renderWorks(data);
+      renderGallery(data);
+      renderSocial(data);
       renderBio(data);
       renderTimeline(data);
       renderExpos(data);
@@ -210,6 +212,76 @@
       '</a>';
     }).join('');
     $$('a', box).forEach(function (el, i) { observe(el, Math.min(i * 0.03, 0.18)); });
+  }
+
+  function renderGallery(data) {
+    var box = $('#gallery');
+    var items = (data.gallery || []);
+    if (!box || !items.length) return;
+    box.innerHTML = items.map(function (g, i) {
+      return '<button class="gallery__item" data-i="' + i + '" aria-label="Ampliar imagen ' + (i + 1) + '">' +
+        '<img src="' + esc(g.file) + '" alt="' + esc(g.alt || 'Escultura de René Alejandro Noa') + '" loading="lazy" decoding="async">' +
+      '</button>';
+    }).join('');
+
+    var lb = $('#lightbox'), img = $('#lbImg'), cap = $('#lbCap'), cnt = $('#lbCount');
+    var idx = 0, open = false;
+
+    function show(i) {
+      idx = (i + items.length) % items.length;
+      img.src = items[idx].file;
+      img.alt = items[idx].alt || 'Escultura de René Alejandro Noa';
+      cap.textContent = 'René Alejandro Noa · ' + String(idx + 1).padStart(2, '0');
+      cnt.textContent = (idx + 1) + ' / ' + items.length;
+    }
+    function openLb(i) {
+      show(i); open = true;
+      lb.classList.add('is-open');
+      lb.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('is-locked');
+    }
+    function closeLb() {
+      open = false;
+      lb.classList.remove('is-open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('is-locked');
+    }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('.gallery__item');
+      if (b) openLb(parseInt(b.dataset.i, 10) || 0);
+    });
+    $('#lbClose').addEventListener('click', closeLb);
+    $('#lbPrev').addEventListener('click', function () { show(idx - 1); });
+    $('#lbNext').addEventListener('click', function () { show(idx + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', function (e) {
+      if (!open) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') show(idx - 1);
+      if (e.key === 'ArrowRight') show(idx + 1);
+    });
+    var sx = 0;
+    lb.addEventListener('touchstart', function (e) { sx = e.changedTouches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 55) show(idx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    var lbp = new URLSearchParams(location.search).get('lb');
+    if (lbp && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      setTimeout(function () { openLb(parseInt(lbp, 10) || 0); }, 700);
+    }
+  }
+
+  function renderSocial(data) {
+    var c = (data.site && data.site.contact) || {};
+    if (c.instagram) {
+      var ig = $('[data-instagram]');
+      if (ig) { ig.href = c.instagram; ig.hidden = false; }
+    }
+    if (c.facebook) {
+      var fb = $('[data-facebook]');
+      if (fb) { fb.href = c.facebook; fb.hidden = false; }
+    }
   }
 
   function renderContact(data) {

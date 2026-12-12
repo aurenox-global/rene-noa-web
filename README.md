@@ -60,3 +60,10 @@ Respeta `prefers-reduced-motion`.
 - Títulos y años de varias piezas sin datar.
 - Título de la instalación premiada en 2025.
 - Originales en alta resolución.
+
+## Galería y redes
+
+- Galería masonry con 70 imágenes en `assets/img/galeria` y visor a pantalla completa (teclado, swipe, contador).
+- Video del taller en `assets/video/reel.mp4`.
+- Enlaces oficiales: Instagram `@noartbronze` y Facebook.
+- Todas las imágenes llevan bordes redondeados y se adaptan a PC y móvil.

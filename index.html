@@ -46,6 +46,7 @@
   <a class="nav__brand" href="#inicio">RENÉ NOA <i>escultor</i></a>
   <nav class="nav__links" aria-label="Principal">
     <a href="#obra">Obra</a>
+    <a href="#galeria">Galería</a>
     <a href="#sobre">Sobre</a>
     <a href="#trayectoria">Trayectoria</a>
     <a href="#exposiciones">Exposiciones</a>
@@ -59,6 +60,7 @@
   <button class="menu__close" id="menuClose">Cerrar</button>
   <nav aria-label="Menú móvil">
     <a href="#obra">Obra</a>
+    <a href="#galeria">Galería</a>
     <a href="#sobre">Sobre</a>
     <a href="#trayectoria">Trayectoria</a>
     <a href="#exposiciones">Exposiciones</a>
@@ -106,6 +108,19 @@
       <p>Esculturas e instalaciones. Una selección de piezas realizadas entre 2022 y 2025.</p>
     </div>
     <div class="works" id="works"><!-- render --></div>
+  </section>
+
+  <!-- galería -->
+  <section class="section" id="galeria">
+    <div class="section__head" data-reveal>
+      <h2>Galería</h2>
+      <p>Obra, detalles y vistas de sala. Toca una imagen para verla completa.</p>
+    </div>
+    <div class="gallery" id="gallery"><!-- render --></div>
+    <figure class="gallery__video" data-reveal>
+      <video src="assets/video/reel.mp4" poster="assets/img/galeria/poster.jpg" controls playsinline preload="metadata"></video>
+      <figcaption>El taller y la obra, en movimiento.</figcaption>
+    </figure>
   </section>
 
   <!-- sobre -->
@@ -172,6 +187,8 @@
     <p data-reveal>Para adquisiciones, exposiciones, colaboraciones y prensa. El taller está en Santiago de Cuba.</p>
     <div class="contact__links" data-reveal>
       <a href="#" data-contact hidden>Escribir</a>
+      <a href="#" data-instagram target="_blank" rel="noopener" hidden>Instagram</a>
+      <a href="#" data-facebook target="_blank" rel="noopener" hidden>Facebook</a>
       <a href="#obra">Ver obra</a>
       <a href="#inicio">Volver arriba</a>
     </div>
@@ -181,6 +198,17 @@
   <span>© <span id="year"></span> René Alejandro Noa García</span>
   <span>Escultura · Santiago de Cuba</span>
 </footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Galería">
+  <button class="lb__close" id="lbClose" aria-label="Cerrar">Cerrar</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Anterior">←</button>
+  <figure class="lb__fig">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Siguiente">→</button>
+  <div class="lb__count" id="lbCount"></div>
+</div>
 
 <script src="assets/js/site.js" defer></script>
 </body>

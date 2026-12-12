@@ -28,6 +28,7 @@
     "sections": [
       "inicio",
       "obra",
+      "galeria",
       "sobre",
       "trayectoria",
       "exposiciones",
@@ -37,8 +38,8 @@
     "contact": {
       "email": null,
       "phone": null,
-      "instagram": null,
-      "facebook": null,
+      "instagram": "https://www.instagram.com/noartbronze/",
+      "facebook": "https://www.facebook.com/share/1CB4GuqSNr/",
       "note": "Datos de contacto pendientes de confirmar con el artista."
     }
   },
@@ -501,5 +502,427 @@
     "Contacto profesional y redes oficiales",
     "Autorización de uso de imágenes (artista y fotógrafos)",
     "Fotografías en alta resolución para hero y fichas de obra"
+  ],
+  "gallery": [
+    {
+      "file": "assets/img/galeria/g003.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g004.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g005.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g006.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g007.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g008.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g009.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g010.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g017.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g018.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g019.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g020.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g021.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g022.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g023.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g024.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g025.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g026.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g027.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g032.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g079.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g080.jpg",
+      "w": 1080,
+      "h": 2376,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g081.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g082.jpg",
+      "w": 1600,
+      "h": 2134,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g083.jpg",
+      "w": 1280,
+      "h": 674,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g084.jpg",
+      "w": 1280,
+      "h": 674,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g088.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g089.jpg",
+      "w": 1080,
+      "h": 2376,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g090.jpg",
+      "w": 1080,
+      "h": 2376,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g091.jpg",
+      "w": 1600,
+      "h": 2134,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g092.jpg",
+      "w": 1280,
+      "h": 620,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g093.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g094.jpg",
+      "w": 1600,
+      "h": 2134,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g095.jpg",
+      "w": 460,
+      "h": 620,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g098.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g099.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g100.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g101.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g102.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g103.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g104.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g105.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g106.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g107.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g123.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g124.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g125.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g126.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g127.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g128.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g129.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g130.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g131.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g132.jpg",
+      "w": 960,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g133.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g134.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g135.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g136.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g137.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g138.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g140.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g141.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g142.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g143.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g144.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g145.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g146.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g147.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g148.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    },
+    {
+      "file": "assets/img/galeria/g149.jpg",
+      "w": 576,
+      "h": 1280,
+      "alt": "Escultura en bronce de René Alejandro Noa"
+    }
   ]
 }
