@@ -66,6 +66,7 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       e.target.classList.add('is-in');
+      e.target.classList.remove('will-reveal');
       io.unobserve(e.target);
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }) : null;
@@ -76,6 +77,37 @@
     if (delay) el.style.setProperty('--d', delay + 's');
     io.observe(el);
   }
+
+  // Las secciones nunca arrancan ocultas: la animación se aplica solo
+  // a lo que está por debajo de la pantalla y el usuario va a descubrir.
+  var primed = false;
+  function primeReveals() {
+    if (primed || !io) return;
+    primed = true;
+    var vh = window.innerHeight || 0;
+    $$('[data-reveal]:not(.is-in)').forEach(function (el) {
+      if (el.classList.contains('will-reveal')) return;
+      if (el.getBoundingClientRect().top > vh * 0.95) {
+        el.classList.add('will-reveal');
+        io.observe(el);
+      }
+    });
+  }
+  window.addEventListener('scroll', primeReveals, { passive: true, once: true });
+  setTimeout(primeReveals, 1200);
+
+  function revealInView() {
+    var vh = window.innerHeight || 0;
+    $$('[data-reveal]:not(.is-in)').forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.95 && r.bottom > 0) el.classList.add('is-in');
+    });
+  }
+  window.addEventListener('scroll', revealInView, { passive: true });
+  window.addEventListener('hashchange', function () { setTimeout(revealInView, 60); });
+  setTimeout(function () {
+    $$('[data-reveal]:not(.is-in)').forEach(function (el) { el.classList.add('is-in'); });
+  }, 3500);
 
   /* parallax */
   var px = $$('[data-parallax]');
@@ -121,7 +153,7 @@
     });
   }
 
-  fetch('data/artista.json?v=20261212c')
+  fetch('data/artista.json?v=20261212d')
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
       renderWorks(data);
@@ -152,7 +184,7 @@
     var spans = [7, 5, 5, 7, 7, 5, 5, 7, 6, 6];
     box.innerHTML = works.map(function (w, i) {
       var shape = w.shape === 'wide' ? ' work--wide' : '';
-      return '<article class="work' + shape + '" data-reveal style="--span:' + (spans[i] || 6) + ';--ar:' + (w.ratio || 0.8) + '">' +
+      return '<article class="work' + shape + '" data-reveal style="--span:' + (spans[i] || 6) + ';--ar:' + (w.ratio || 0.8) + ';--d:' + (i * 0.07).toFixed(2) + 's">' +
         '<div class="work__media">' +
           '<span class="work__no">' + String(i + 1).padStart(2, '0') + '</span>' +
           '<img src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '" loading="lazy" decoding="async">' +

@@ -46,6 +46,7 @@
   <a class="nav__brand" href="#inicio">RENÉ NOA <i>escultor</i></a>
   <nav class="nav__links" aria-label="Principal">
     <a href="#obra">Obra</a>
+    <a href="#proceso">Proceso</a>
     <a href="#galeria">Galería</a>
     <a href="#sobre">Sobre</a>
     <a href="#trayectoria">Trayectoria</a>
@@ -60,6 +61,7 @@
   <button class="menu__close" id="menuClose">Cerrar</button>
   <nav aria-label="Menú móvil">
     <a href="#obra">Obra</a>
+    <a href="#proceso">Proceso</a>
     <a href="#galeria">Galería</a>
     <a href="#sobre">Sobre</a>
     <a href="#trayectoria">Trayectoria</a>
@@ -110,13 +112,48 @@
     <div class="works" id="works"><!-- render --></div>
   </section>
 
+
+  <!-- proceso -->
+  <section class="section" id="proceso">
+    <div class="section__head" data-reveal>
+      <h2>Proceso</h2>
+      <p>Del boceto a la pátina. Cuatro pasos y un solo bronce.</p>
+    </div>
+    <ol class="steps">
+      <li class="step" data-reveal style="--d:.05s">
+        <span class="step__num">01</span>
+        <h3>Modelado</h3>
+        <p>La pieza nace en cera, construida a mano hasta el último pliegue del rostro.</p>
+        <span class="step__meta">cera · semanas</span>
+      </li>
+      <li class="step" data-reveal style="--d:.15s">
+        <span class="step__num">02</span>
+        <h3>Molde</h3>
+        <p>La cera se recubre de refractario y se cuece: la cera se va, queda el hueco exacto.</p>
+        <span class="step__meta">cera perdida</span>
+      </li>
+      <li class="step" data-reveal style="--d:.25s">
+        <span class="step__num">03</span>
+        <h3>Colada</h3>
+        <p>El bronce funde a más de mil grados y ocupa el molde. Después, enfriar sin prisa.</p>
+        <span class="step__meta">bronce · 1.100 °C</span>
+      </li>
+      <li class="step" data-reveal style="--d:.35s">
+        <span class="step__num">04</span>
+        <h3>Pátina</h3>
+        <p>Limpieza, soldadura y pátina al fuego. El color final se decide pieza a pieza.</p>
+        <span class="step__meta">acabado · firma</span>
+      </li>
+    </ol>
+  </section>
+
   <!-- galería -->
   <section class="section" id="galeria">
     <div class="section__head" data-reveal>
       <h2>Galería</h2>
       <p>Obra, detalles y vistas de sala. Toca una imagen para verla completa.</p>
     </div>
-    <figure class="gallery__video" data-reveal>
+    <figure class="gallery__video">
       <video src="assets/video/reel.mp4" poster="assets/img/galeria/poster.jpg" controls playsinline preload="metadata"></video>
       <figcaption>El taller y la obra, en movimiento.</figcaption>
     </figure>
