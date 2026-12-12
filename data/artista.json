@@ -127,7 +127,8 @@
       "detail": "Gran Premio, II Salón Regional, 2023",
       "shape": "portrait",
       "award": "Gran Premio, II Salón Regional de Arte Contemporáneo, 2023",
-      "verified": true
+      "verified": true,
+      "ratio": 0.543
     },
     {
       "id": "reflejos",
@@ -138,7 +139,8 @@
       "alt": "Escultura en bronce de una figura con tocado en forma de estrella y pequeñas figuras en la base",
       "detail": "Serie",
       "shape": "portrait",
-      "verified": true
+      "verified": true,
+      "ratio": 0.568
     },
     {
       "id": "el-arca",
@@ -148,7 +150,8 @@
       "image": "assets/img/obra-el-arca.jpeg",
       "alt": "Escultura en bronce con forma de mano ahuecada, remos y una llave con una figura en su interior",
       "shape": "portrait",
-      "verified": true
+      "verified": true,
+      "ratio": 0.627
     },
     {
       "id": "virgen-manto",
@@ -158,7 +161,8 @@
       "image": "assets/img/obra-sin-titulo-virgen-01.jpg",
       "alt": "Virgen de bronce con manto calado y brazo extendido sobre una base de figuras",
       "shape": "portrait",
-      "verified": false
+      "verified": false,
+      "ratio": 0.562
     },
     {
       "id": "virgen-oval",
@@ -168,7 +172,8 @@
       "image": "assets/img/obra-sin-titulo-virgen-02.jpg",
       "alt": "Escultura ovalada de bronce con espirales, cruz y un querubín",
       "shape": "portrait",
-      "verified": false
+      "verified": false,
+      "ratio": 0.507
     },
     {
       "id": "virgen-halo",
@@ -178,7 +183,8 @@
       "image": "assets/img/obra-virgen-halo-frontal.jpg",
       "alt": "Virgen de bronce con halo calado y manto de medallones",
       "shape": "portrait",
-      "verified": false
+      "verified": false,
+      "ratio": 0.551
     },
     {
       "id": "figura-llave",
@@ -189,7 +195,8 @@
       "alt": "Figura de bronce con cabeza en forma de ojo de cerradura sobre una base de cabezas",
       "detail": "Vista de sala",
       "shape": "wide",
-      "verified": false
+      "verified": false,
+      "ratio": 1.778
     },
     {
       "id": "virgen-jaula",
@@ -200,7 +207,8 @@
       "alt": "Escultura de una Virgen dentro de una jaula metálica, junto a una pared de relicarios",
       "detail": "Vista de sala",
       "shape": "wide",
-      "verified": false
+      "verified": false,
+      "ratio": 1.778
     },
     {
       "id": "instalacion-2025",
@@ -212,7 +220,8 @@
       "detail": "Gran Premio, III Salón, 2025",
       "shape": "wide",
       "award": "Gran Premio, III Salón de Arte Contemporáneo René Valdés Cedeño, 2025",
-      "verified": false
+      "verified": false,
+      "ratio": 1.545
     },
     {
       "id": "sala-iluminame",
@@ -223,7 +232,8 @@
       "alt": "Vista de la exposición Ilumíname madre con esculturas y relicarios",
       "detail": "Galería René Valdés Cedeño",
       "shape": "wide",
-      "verified": true
+      "verified": true,
+      "ratio": 1.778
     }
   ],
   "exhibitions": [
@@ -264,7 +274,7 @@
       "type": "serie",
       "year": null,
       "venue": "Santiago de Cuba",
-      "city": "Santiago de Cuba",
+      "city": "",
       "note": "Serie expuesta en su ciudad natal."
     }
   ],

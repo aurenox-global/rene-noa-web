@@ -3,6 +3,12 @@
   var $  = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ONLY = new URLSearchParams(location.search).get('only');
+  if (ONLY && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    var st = document.createElement('style');
+    st.textContent = '.hero,.marquee,.contact,.footer{display:none!important}main>section{display:none!important}#' + ONLY + '{display:block!important;padding-top:90px}';
+    document.head.appendChild(st);
+  }
   document.getElementById('year').textContent = new Date().getFullYear();
 
   /* apertura */
@@ -27,6 +33,7 @@
 
   /* nav */
   var nav = $('#nav');
+
   var lastY = 0, ticking = false;
   function onScrollNav() {
     var y = window.scrollY;
@@ -124,6 +131,13 @@
       renderPress(data);
       renderContact(data);
       onParallax();
+      var to = new URLSearchParams(location.search).get('to');
+      if (to) {
+        var target = document.getElementById(to);
+        if (target) setTimeout(function () {
+          window.scrollTo(0, target.getBoundingClientRect().top + window.scrollY - 70);
+        }, 700);
+      }
     })
     .catch(function (err) {
       console.warn('No se pudo cargar data/artista.json', err);
@@ -136,7 +150,7 @@
     var spans = [7, 5, 5, 7, 7, 5, 5, 7, 6, 6];
     box.innerHTML = works.map(function (w, i) {
       var shape = w.shape === 'wide' ? ' work--wide' : '';
-      return '<article class="work' + shape + '" data-reveal style="--span:' + (spans[i] || 6) + '">' +
+      return '<article class="work' + shape + '" data-reveal style="--span:' + (spans[i] || 6) + ';--ar:' + (w.ratio || 0.8) + '">' +
         '<div class="work__media">' +
           '<span class="work__no">' + String(i + 1).padStart(2, '0') + '</span>' +
           '<img src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '" loading="lazy" decoding="async">' +
