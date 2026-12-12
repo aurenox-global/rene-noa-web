@@ -121,7 +121,7 @@
     });
   }
 
-  fetch('data/artista.json')
+  fetch('data/artista.json?v=20261212c')
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
       renderWorks(data);
