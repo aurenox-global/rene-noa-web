@@ -153,9 +153,55 @@
     });
   }
 
-  fetch('data/artista.json?v=20261212d')
+  var savedLang = '';
+  try { savedLang = localStorage.getItem('lang') || ''; } catch (e) {}
+  var LANG = (new URLSearchParams(location.search).get('lang') || savedLang || 'es');
+  if (LANG !== 'en') LANG = 'es';
+  var SITE = null;
+
+  function tr(key) {
+    var d = (window.I18N && I18N[LANG]) || {};
+    var base = (window.I18N && I18N.es) || {};
+    return (d[key] != null ? d[key] : base[key]) || '';
+  }
+
+  function applyStatic() {
+    document.documentElement.lang = LANG;
+    $$('[data-i18n]').forEach(function (el) {
+      var v = tr(el.getAttribute('data-i18n'));
+      if (v) el.innerHTML = v;
+    });
+    $$('[data-set-lang]').forEach(function (b) {
+      b.classList.toggle('is-on', b.getAttribute('data-set-lang') === LANG);
+    });
+    document.title = LANG === 'en' ? 'René Alejandro Noa — Sculptor' : 'René Alejandro Noa — Escultor';
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute('content', tr('meta.desc'));
+  }
+
+  function setLang(l) {
+    LANG = l === 'en' ? 'en' : 'es';
+    try { localStorage.setItem('lang', LANG); } catch (e) {}
+    applyStatic();
+    if (SITE) {
+      renderWorks(SITE); renderBio(SITE); renderTimeline(SITE); renderExpos(SITE); renderPress(SITE);
+    }
+    if (document.body.classList.contains('is-locked')) setMenu(false);
+    var u = new URL(location.href);
+    if (LANG === 'es') u.searchParams.delete('lang'); else u.searchParams.set('lang', 'en');
+    history.replaceState(null, '', u.toString());
+  }
+
+  $$('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); });
+  });
+  applyStatic();
+
+  fetch('data/artista.json?v=20261212e')
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (data) {
+      SITE = data;
+      applyStatic();
       renderWorks(data);
       renderGallery(data);
       renderSocial(data);
@@ -190,8 +236,8 @@
           '<img src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '" loading="lazy" decoding="async">' +
         '</div>' +
         '<div class="work__cap">' +
-          '<div><h3>' + esc(w.title) + '</h3>' +
-          '<p>' + esc(w.technique || '') + (w.detail ? ' · ' + esc(w.detail) : '') + '</p></div>' +
+          '<div><h3>' + esc(LANG === 'en' && w.title_en ? w.title_en : w.title) + '</h3>' +
+          '<p>' + esc(LANG === 'en' && w.technique_en ? w.technique_en : (w.technique || '')) + (w.detail ? ' · ' + esc(LANG === 'en' && w.detail_en ? w.detail_en : w.detail) : '') + '</p></div>' +
           '<span class="work__year">' + (w.year ? esc(w.year) : '') + '</span>' +
         '</div>' +
       '</article>';
@@ -201,7 +247,8 @@
 
   function renderBio(data) {
     var box = $('#bio');
-    box.innerHTML = (data.artist.longBio || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+    var bio = (LANG === 'en' && data.artist.longBio_en) ? data.artist.longBio_en : (data.artist.longBio || []);
+    box.innerHTML = bio.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
     $$('p', box).forEach(function (p, i) {
       p.setAttribute('data-reveal', '');
       p.style.setProperty('--d', (i * 0.05) + 's');
@@ -214,7 +261,7 @@
     box.innerHTML = '<div class="timeline__bar" id="timelineBar"></div>' + (data.timeline || []).map(function (t) {
       return '<div class="tl" data-reveal>' +
         '<span class="tl__year">' + esc(t.year) + '</span>' +
-        '<p class="tl__text">' + esc(t.text) + '</p>' +
+        '<p class="tl__text">' + esc(LANG === 'en' && t.text_en ? t.text_en : t.text) + '</p>' +
       '</div>';
     }).join('');
     $$('.tl', box).forEach(function (el, i) { observe(el, Math.min(i * 0.03, 0.24)); });
@@ -226,9 +273,9 @@
     box.innerHTML = items.map(function (e) {
       return '<article class="expo" data-reveal>' +
         '<span class="expo__year">' + (e.year || '—') + '</span>' +
-        '<span class="expo__title">' + esc(e.title) + '</span>' +
+        '<span class="expo__title">' + esc(LANG === 'en' && e.title_en ? e.title_en : e.title) + '</span>' +
         '<span class="expo__venue">' + esc(e.venue) + (e.city ? ', ' + esc(e.city) : '') + '</span>' +
-        '<span class="expo__type">' + esc(e.type) + '</span>' +
+        '<span class="expo__type">' + esc(LANG === 'en' && e.type_en ? e.type_en : e.type) + '</span>' +
       '</article>';
     }).join('');
     $$('.expo', box).forEach(function (el, i) { observe(el, Math.min(i * 0.04, 0.2)); });
@@ -238,7 +285,7 @@
     var box = $('#press');
     box.innerHTML = (data.press || []).map(function (p) {
       return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener" data-reveal>' +
-        '<span><h3>' + esc(p.title) + '</h3>' +
+        '<span><h3>' + esc(LANG === 'en' && p.title_en ? p.title_en : p.title) + '</h3>' +
         '<p>' + esc(p.outlet) + (p.author ? ' · ' + esc(p.author) : '') + '</p></span>' +
         '<small>' + esc(p.date) + '</small>' +
       '</a>';

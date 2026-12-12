@@ -67,3 +67,9 @@ Respeta `prefers-reduced-motion`.
 - Video del taller en `assets/video/reel.mp4`.
 - Enlaces oficiales: Instagram `@noartbronze` y Facebook.
 - Todas las imágenes llevan bordes redondeados y se adaptan a PC y móvil.
+
+## Idioma
+
+- Selector ES / EN en la cabecera (y en el menú móvil).
+- Traduce textos estáticos y contenido del JSON (bio, obra, trayectoria, exposiciones, prensa).
+- Guarda la preferencia en localStorage y admite el parámetro lang=en.
