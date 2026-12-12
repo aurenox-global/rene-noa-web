@@ -400,3 +400,20 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .gallery__video video{width:auto;max-width:100%;display:block;max-height:72vh;border-radius:18px;background:#0d0d0f}
 .gallery__video figcaption{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:12px 2px;text-align:center}
 .gallery__video figcaption a{color:var(--bronze)}
+
+/* --- formato tipográfico como la referencia --- */
+.brand{display:flex;align-items:baseline;gap:9px;letter-spacing:.06em}
+.brand i{font-family:"Playwrite US Modern",cursive;font-style:normal;font-size:12px;color:var(--bronze);letter-spacing:0;font-weight:300}
+.nav__links a{text-transform:capitalize}
+.contact{display:grid;grid-template-columns:1.35fr 1fr;grid-template-areas:"note note" "h2 h2" "sub links";gap:18px clamp(30px,5vw,80px)}
+.contact .note{grid-area:note}
+.contact h2{grid-area:h2;text-transform:uppercase;font-family:"Funnel Display",var(--font);font-weight:300;font-size:clamp(44px,7.4vw,120px);line-height:.9;letter-spacing:-.04em}
+.contact__sub{grid-area:sub;align-self:end;margin:0}
+.contact__links{grid-area:links;justify-self:end;align-self:end;display:flex;gap:18px;flex-wrap:wrap}
+.contact__links .btn{padding:0;border:0;background:none;color:#fff;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border-radius:0}
+.contact__links .btn:hover{color:var(--bronze);transform:none}
+.footer{text-transform:uppercase;font-size:10px;letter-spacing:.14em}
+@media (max-width:760px){
+  .contact{grid-template-columns:1fr;grid-template-areas:"note" "h2" "sub" "links"}
+  .contact__links{justify-self:start}
+}

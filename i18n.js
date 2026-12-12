@@ -91,6 +91,7 @@
     'Para adquisiciones, exposiciones, colaboraciones y prensa. El taller está en Santiago de Cuba.': 'For acquisitions, exhibitions, collaborations and press. The studio is in Santiago de Cuba.',
     'Volver arriba ↑': 'Back to top ↑',
     'Sitio oficial · Bronce a la cera perdida': 'Official site · Lost-wax bronze',
+    'Escultura · Santiago de Cuba': 'Sculpture · Santiago de Cuba',
     'Ver más': 'See more', '55 imágenes': '55 images',
     'En busca de Arturo': 'In Search of Arturo',
     'Reflejos (serie)': 'Reflections (series)',
