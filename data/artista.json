@@ -1,0 +1,495 @@
+{
+  "meta": {
+    "project": "ReneWeb",
+    "workingTitle": "René Alejandro Noa García — Escultor",
+    "language": "es",
+    "status": "sitio-v1",
+    "referenceSite": "https://mobirise.com/extensions/hatterm5/",
+    "referenceNote": "Se adaptan las transiciones y animaciones del tema Hatter M5: apertura en columnas, máscaras de texto, revelados al scroll, parallax y marquesina.",
+    "updatedAt": "2026-12-12",
+    "basePath": "/mnt/c/Users/zota/Documents/STUDIO/ReneWeb",
+    "notes": "Las imágenes son de prensa/cortesía y requieren autorización para uso público."
+  },
+  "site": {
+    "domain": null,
+    "title": "René Alejandro Noa García",
+    "tagline": "Escultor · bronce a la cera perdida · Santiago de Cuba",
+    "description": "Sitio del escultor cubano René Alejandro Noa García (Santiago de Cuba, 1987): obra en bronce a la cera perdida, exposiciones, premios y prensa.",
+    "keywords": [
+      "René Alejandro Noa",
+      "René Noa García",
+      "escultor cubano",
+      "arte cubano contemporáneo",
+      "bronce a la cera perdida",
+      "Santiago de Cuba",
+      "Virgen de la Caridad",
+      "Caguayo"
+    ],
+    "sections": [
+      "inicio",
+      "obra",
+      "sobre",
+      "trayectoria",
+      "exposiciones",
+      "prensa",
+      "contacto"
+    ],
+    "contact": {
+      "email": null,
+      "phone": null,
+      "instagram": null,
+      "facebook": null,
+      "note": "Datos de contacto pendientes de confirmar con el artista."
+    }
+  },
+  "artist": {
+    "name": "René Alejandro Noa García",
+    "displayName": "René Alejandro Noa",
+    "birthYear": 1987,
+    "birthplace": "Santiago de Cuba, Cuba",
+    "nationality": "cubana",
+    "discipline": "Escultura y artes visuales",
+    "technique": "Bronce a la cera perdida, orfebrería, ensamblaje e instalación",
+    "themes": [
+      "Espiritualidad",
+      "Fe y nación",
+      "Virgen de la Caridad del Cobre",
+      "Identidad cubana",
+      "Emigración y memoria",
+      "Religiosidad popular"
+    ],
+    "education": [
+      {
+        "year": 2006,
+        "institution": "Academia de Artes Plásticas José Joaquín Tejada",
+        "place": "Santiago de Cuba",
+        "note": "Graduado a los 19 años"
+      }
+    ],
+    "shortBio": "Escultor santiaguero nacido en 1987. Trabaja el bronce a la cera perdida con una factura de orfebre, ahondando en la espiritualidad, la fe y la identidad cubana.",
+    "longBio": [
+      "René Alejandro Noa García nació en Santiago de Cuba en 1987 y se graduó en 2006 en la Academia de Artes Plásticas José Joaquín Tejada. Su formación y su taller están ligados a la tradición escultórica del oriente cubano.",
+      "Su obra se articula en torno a la espiritualidad y la relación entre nación, identidad y fe. La Virgen de la Caridad del Cobre, Yemayá, los querubines, las velas y el mapa de la isla aparecen en piezas de bronce realizadas mediante la cera perdida, un oficio exigente y con pocos cultores en el panorama cubano actual.",
+      "En 2022 obtuvo el Premio Colateral del Consejo Provincial de las Artes Plásticas en el I Salón de Arte Contemporáneo por «La persistencia de la fe». En 2023 recibió el Gran Premio del II Salón Regional de Arte Contemporáneo por «En busca de Arturo», y en 2025 el Gran Premio del III Salón de Arte Contemporáneo René Valdés Cedeño por una instalación.",
+      "Su primera muestra personal, «Ilumíname madre» (2024), se presentó en la Galería René Valdés Cedeño durante el Festival del Caribe. Le siguieron «Devociones» (2024, Casa Vitier García-Marruz, La Habana) y «Con la Isla a cuestas» (2025, Centro Provincial de Artes Plásticas de Holguín), donde amplió su discurso hacia la memoria y la emigración."
+    ],
+    "statement": [
+      "Me atrae el tema de la Virgen porque representa a todos los cubanos; ahora incorporé el mapa de Cuba y una espada que la cuida.",
+      "El objetivo es referenciar la temática social, lo que se vive actualmente y lo que como persona me inquieta, de donde nace mi creatividad."
+    ],
+    "statementSources": [
+      "Sierra Maestra, «Dos Vírgenes en el éxito de René Alejandro», 8 oct 2023",
+      "ACN, «Potencian desde Holguín el intercambio artístico entre provincias», 17 ene 2025"
+    ]
+  },
+  "timeline": [
+    {
+      "year": 1987,
+      "text": "Nace en Santiago de Cuba."
+    },
+    {
+      "year": 2006,
+      "text": "Se gradúa en la Academia de Artes Plásticas José Joaquín Tejada."
+    },
+    {
+      "year": 2022,
+      "text": "Premio Colateral del Consejo Provincial de Artes Plásticas en el I Salón de Arte Contemporáneo por «La persistencia de la fe»."
+    },
+    {
+      "year": 2023,
+      "text": "Gran Premio del II Salón Regional de Arte Contemporáneo por «En busca de Arturo»."
+    },
+    {
+      "year": 2024,
+      "text": "Primera muestra personal: «Ilumíname madre», Galería René Valdés Cedeño, Festival del Caribe."
+    },
+    {
+      "year": 2024,
+      "text": "«Devociones», junto a Silvia Rodríguez Rivero, Casa Vitier García-Marruz, La Habana."
+    },
+    {
+      "year": 2025,
+      "text": "«Con la Isla a cuestas», Centro Provincial de Artes Plásticas de Holguín."
+    },
+    {
+      "year": 2025,
+      "text": "Gran Premio del III Salón de Arte Contemporáneo René Valdés Cedeño."
+    }
+  ],
+  "works": [
+    {
+      "id": "en-busca-de-arturo",
+      "title": "En busca de Arturo",
+      "year": 2023,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-en-busca-de-arturo.jpeg",
+      "alt": "Escultura en bronce de una Virgen con corona, halo calado y un gran crucifijo sobre el manto",
+      "detail": "Gran Premio, II Salón Regional, 2023",
+      "shape": "portrait",
+      "award": "Gran Premio, II Salón Regional de Arte Contemporáneo, 2023",
+      "verified": true
+    },
+    {
+      "id": "reflejos",
+      "title": "Reflejos (serie)",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-reflejos.jpeg",
+      "alt": "Escultura en bronce de una figura con tocado en forma de estrella y pequeñas figuras en la base",
+      "detail": "Serie",
+      "shape": "portrait",
+      "verified": true
+    },
+    {
+      "id": "el-arca",
+      "title": "El arca",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-el-arca.jpeg",
+      "alt": "Escultura en bronce con forma de mano ahuecada, remos y una llave con una figura en su interior",
+      "shape": "portrait",
+      "verified": true
+    },
+    {
+      "id": "virgen-manto",
+      "title": "Sin título (Virgen, manto calado)",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-sin-titulo-virgen-01.jpg",
+      "alt": "Virgen de bronce con manto calado y brazo extendido sobre una base de figuras",
+      "shape": "portrait",
+      "verified": false
+    },
+    {
+      "id": "virgen-oval",
+      "title": "Sin título (Virgen, forma oval)",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-sin-titulo-virgen-02.jpg",
+      "alt": "Escultura ovalada de bronce con espirales, cruz y un querubín",
+      "shape": "portrait",
+      "verified": false
+    },
+    {
+      "id": "virgen-halo",
+      "title": "Sin título (Virgen, halo)",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-virgen-halo-frontal.jpg",
+      "alt": "Virgen de bronce con halo calado y manto de medallones",
+      "shape": "portrait",
+      "verified": false
+    },
+    {
+      "id": "figura-llave",
+      "title": "Sin título (figura y llave)",
+      "year": null,
+      "technique": "Bronce a la cera perdida",
+      "image": "assets/img/obra-figura-llave.jpg",
+      "alt": "Figura de bronce con cabeza en forma de ojo de cerradura sobre una base de cabezas",
+      "detail": "Vista de sala",
+      "shape": "wide",
+      "verified": false
+    },
+    {
+      "id": "virgen-jaula",
+      "title": "Sin título (Virgen en jaula)",
+      "year": null,
+      "technique": "Bronce y metal",
+      "image": "assets/img/obra-virgen-jaula.jpg",
+      "alt": "Escultura de una Virgen dentro de una jaula metálica, junto a una pared de relicarios",
+      "detail": "Vista de sala",
+      "shape": "wide",
+      "verified": false
+    },
+    {
+      "id": "instalacion-2025",
+      "title": "Instalación (III Salón, 2025)",
+      "year": 2025,
+      "technique": "Instalación",
+      "image": "assets/img/instalacion-iii-salon-2025.jpg",
+      "alt": "Instalación con una mano dorada sobre panel negro y pequeñas manos repetidas",
+      "detail": "Gran Premio, III Salón, 2025",
+      "shape": "wide",
+      "award": "Gran Premio, III Salón de Arte Contemporáneo René Valdés Cedeño, 2025",
+      "verified": false
+    },
+    {
+      "id": "sala-iluminame",
+      "title": "Ilumíname madre (vista de sala)",
+      "year": 2024,
+      "technique": "Exposición individual",
+      "image": "assets/img/sala-iluminame-madre.jpg",
+      "alt": "Vista de la exposición Ilumíname madre con esculturas y relicarios",
+      "detail": "Galería René Valdés Cedeño",
+      "shape": "wide",
+      "verified": true
+    }
+  ],
+  "exhibitions": [
+    {
+      "title": "Ilumíname madre",
+      "type": "individual",
+      "year": 2024,
+      "venue": "Galería René Valdés Cedeño",
+      "city": "Santiago de Cuba",
+      "context": "43 Festival del Caribe",
+      "note": "Primera muestra personal."
+    },
+    {
+      "title": "Devociones",
+      "type": "colectiva",
+      "year": 2024,
+      "venue": "Casa Vitier García-Marruz",
+      "city": "La Habana",
+      "with": [
+        "Silvia Rodríguez Rivero"
+      ],
+      "note": "Lienzos y esculturas de bronce; acompañó José María Vitier."
+    },
+    {
+      "title": "Con la Isla a cuestas",
+      "type": "individual",
+      "year": 2025,
+      "venue": "Centro Provincial de Artes Plásticas",
+      "city": "Holguín",
+      "curators": [
+        "Tania Dranguet Guerrero",
+        "Erian Peña Pupo"
+      ],
+      "note": "Memoria y emigración; escultura en cera perdida con espejos, velas y querubines."
+    },
+    {
+      "title": "La súplica (serie)",
+      "type": "serie",
+      "year": null,
+      "venue": "Santiago de Cuba",
+      "city": "Santiago de Cuba",
+      "note": "Serie expuesta en su ciudad natal."
+    }
+  ],
+  "collectiveShows": [
+    "Gráfica, Taller Cultural Luis Díaz Oduardo",
+    "III Salón de Arte Joven, Galería Antón Morales, Guantánamo",
+    "Distintas Miradas del Arte de Hoy (centenario de Juan Boch)",
+    "Jornada por la Cultura Cubana",
+    "Casa del Caribe",
+    "Sin Límites, Taller Cultural Luis Díaz Oduardo",
+    "Salón 30 de Noviembre, Centro Provincial de Artes Plásticas y Diseño"
+  ],
+  "awards": [
+    {
+      "year": 2022,
+      "name": "Premio Colateral del Consejo Provincial de Artes Plásticas",
+      "context": "I Salón de Arte Contemporáneo",
+      "work": "La persistencia de la fe"
+    },
+    {
+      "year": 2023,
+      "name": "Gran Premio",
+      "context": "II Salón Regional de Arte Contemporáneo",
+      "work": "En busca de Arturo",
+      "note": "Jurado presidido por Alberto Lescay; premio: exposición personal y 60 000 CUP."
+    },
+    {
+      "year": 2025,
+      "name": "Gran Premio",
+      "context": "III Salón de Arte Contemporáneo René Valdés Cedeño, Sistema Caguayo",
+      "work": "Instalación (título por confirmar)"
+    }
+  ],
+  "press": [
+    {
+      "outlet": "ACN",
+      "date": "2025-10-18",
+      "title": "Artista visual santiaguero gana III Salón de Arte Contemporáneo",
+      "url": "https://www.acn.cu/cultura/artista-visual-santiaguero-gana-iii-salon-de-arte-contemporaneo"
+    },
+    {
+      "outlet": "ACN",
+      "date": "2025-01-17",
+      "title": "Potencian desde Holguín el intercambio artístico entre provincias",
+      "url": "https://www.acn.cu/cultura/potencian-desde-holguin-el-intercambio-artistico-entre-provincias"
+    },
+    {
+      "outlet": "La Jiribilla",
+      "date": "2024",
+      "title": "Iluminaciones escultóricas de René Noa García",
+      "url": "https://www.lajiribilla.cu/iluminaciones-escultoricas-de-rene-noa-garcia/"
+    },
+    {
+      "outlet": "La Jiribilla",
+      "date": "2025",
+      "title": "Esa luz que nos nace del alma",
+      "url": "https://www.lajiribilla.cu/esa-luz-que-nos-nace-del-alma/"
+    },
+    {
+      "outlet": "Sierra Maestra",
+      "date": "2023-10-08",
+      "title": "Dos Vírgenes en el éxito de René Alejandro",
+      "author": "Miguel Ángel Gainza Chacón",
+      "url": "https://sierramaestra.cu/index.php/ar/titulares/item/8444-dos-virgenes-en-el-exito-de-rene-alejandro"
+    },
+    {
+      "outlet": "Radio Enciclopedia",
+      "date": "2024-12-13",
+      "title": "Exposición Devociones celebra el primer aniversario de la Casa Vitier García-Marruz",
+      "url": "https://www.radioenciclopedia.cu/exposicion-devociones-celebra-el-primer-aniversario-de-la-casa-vitier-garcia-marruz-13122024/"
+    },
+    {
+      "outlet": "OnCubaNews",
+      "date": "2024-12",
+      "title": "«Devociones» de Silvia Rodríguez Rivero y René Alejandro Noa",
+      "url": "https://oncubanews.com/cartelera/cartelera-artes-visuales/devociones-de-silvia-rodriguez-rivero-y-rene-alejandro-noa/"
+    }
+  ],
+  "images": [
+    {
+      "file": "assets/img/retrato-poster-iluminame-madre.jpg",
+      "role": "retrato",
+      "width": 760,
+      "height": 760,
+      "alt": "René Alejandro Noa junto al cartel de su exposición «Ilumíname madre»",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/iluminaciones-escultoricas-de-rene-noa-garcia/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/retrato-entrevista.jpg",
+      "role": "retrato",
+      "width": 630,
+      "height": 840,
+      "alt": "Retrato de René Alejandro Noa durante una entrevista",
+      "credit": "Sierra Maestra / Miguel Ángel Gainza Chacón",
+      "source": "https://sierramaestra.cu/index.php/ar/titulares/item/8444-dos-virgenes-en-el-exito-de-rene-alejandro",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/retrato-galeria.jpg",
+      "role": "retrato",
+      "width": 870,
+      "height": 1160,
+      "alt": "René Alejandro Noa junto a una de sus esculturas en la galería",
+      "credit": "Sierra Maestra / Miguel Ángel Gainza Chacón",
+      "source": "https://sierramaestra.cu/index.php/ar/titulares/item/8444-dos-virgenes-en-el-exito-de-rene-alejandro",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-en-busca-de-arturo.jpeg",
+      "role": "obra",
+      "width": 375,
+      "height": 690,
+      "alt": "En busca de Arturo, bronce a la cera perdida",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/esa-luz-que-nos-nace-del-alma/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-reflejos.jpeg",
+      "role": "obra",
+      "width": 418,
+      "height": 735,
+      "alt": "Reflejos, bronce a la cera perdida",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/esa-luz-que-nos-nace-del-alma/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-el-arca.jpeg",
+      "role": "obra",
+      "width": 419,
+      "height": 668,
+      "alt": "El arca, bronce a la cera perdida",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/esa-luz-que-nos-nace-del-alma/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-sin-titulo-virgen-01.jpg",
+      "role": "obra",
+      "width": 562,
+      "height": 1000,
+      "alt": "Virgen de bronce con manto calado",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/iluminaciones-escultoricas-de-rene-noa-garcia/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-sin-titulo-virgen-02.jpg",
+      "role": "obra",
+      "width": 507,
+      "height": 1000,
+      "alt": "Escultura oval de bronce con espirales y querubín",
+      "credit": "La Jiribilla / cortesía del artista",
+      "source": "https://www.lajiribilla.cu/iluminaciones-escultoricas-de-rene-noa-garcia/",
+      "license": "Prensa/cortesía — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-virgen-halo-frontal.jpg",
+      "role": "obra",
+      "width": 463,
+      "height": 840,
+      "alt": "Virgen de bronce con halo calado, vista frontal",
+      "credit": "Sierra Maestra / Miguel Ángel Gainza Chacón",
+      "source": "https://sierramaestra.cu/index.php/ar/titulares/item/8444-dos-virgenes-en-el-exito-de-rene-alejandro",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-figura-llave.jpg",
+      "role": "obra",
+      "width": 1600,
+      "height": 900,
+      "alt": "Figura de bronce con cabeza en forma de ojo de cerradura",
+      "credit": "Sistema Caguayo",
+      "source": "https://www.caguayo.co.cu/caguayo_galleries/iluminame-madre-rene-noa/",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/obra-virgen-jaula.jpg",
+      "role": "obra",
+      "width": 1600,
+      "height": 900,
+      "alt": "Virgen de bronce dentro de una jaula metálica",
+      "credit": "Sistema Caguayo",
+      "source": "https://www.caguayo.co.cu/caguayo_galleries/iluminame-madre-rene-noa/",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/sala-iluminame-madre.jpg",
+      "role": "sala",
+      "width": 1600,
+      "height": 900,
+      "alt": "Vista de sala de Ilumíname madre",
+      "credit": "Sistema Caguayo",
+      "source": "https://www.caguayo.co.cu/caguayo_galleries/iluminame-madre-rene-noa/",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/instalacion-iii-salon-2025.jpg",
+      "role": "instalacion",
+      "width": 720,
+      "height": 466,
+      "alt": "Instalación premiada en el III Salón de Arte Contemporáneo",
+      "credit": "ACN",
+      "source": "https://www.acn.cu/cultura/artista-visual-santiaguero-gana-iii-salon-de-arte-contemporaneo",
+      "license": "Prensa — autorización pendiente"
+    },
+    {
+      "file": "assets/img/cartel-con-la-isla-a-cuestas.jpg",
+      "role": "cartel",
+      "width": 720,
+      "height": 466,
+      "alt": "Cartel de la exposición Con la Isla a cuestas",
+      "credit": "ACN",
+      "source": "https://www.acn.cu/cultura/potencian-desde-holguin-el-intercambio-artistico-entre-provincias",
+      "license": "Prensa — autorización pendiente"
+    }
+  ],
+  "pending": [
+    "Título exacto de la instalación premiada en 2025",
+    "Año y títulos de las piezas sin datar",
+    "Contacto profesional y redes oficiales",
+    "Autorización de uso de imágenes (artista y fotógrafos)",
+    "Fotografías en alta resolución para hero y fichas de obra"
+  ]
+}

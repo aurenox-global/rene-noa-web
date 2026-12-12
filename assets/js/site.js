@@ -1,0 +1,223 @@
+/* RENÉ NOA — interacciones */
+(function () {
+  var $  = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* apertura */
+  var opening = $('#opening');
+  var seen = sessionStorage.getItem('noa-opened');
+  function finishOpening() {
+    document.documentElement.classList.add('is-ready');
+    document.body.classList.remove('is-locked');
+  }
+  if (reduce || seen) {
+    opening.classList.add('is-hidden');
+    finishOpening();
+  } else {
+    document.body.classList.add('is-locked');
+    setTimeout(function () { opening.classList.add('is-done'); }, 1250);
+    setTimeout(function () {
+      opening.classList.add('is-hidden');
+      finishOpening();
+      sessionStorage.setItem('noa-opened', '1');
+    }, 2500);
+  }
+
+  /* nav */
+  var nav = $('#nav');
+  var lastY = 0, ticking = false;
+  function onScrollNav() {
+    var y = window.scrollY;
+    nav.classList.toggle('is-scrolled', y > 30);
+    if (y > 420 && y > lastY + 6) nav.classList.add('is-hidden');
+    else if (y < lastY - 6 || y < 200) nav.classList.remove('is-hidden');
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { requestAnimationFrame(onScrollNav); ticking = true; }
+  }, { passive: true });
+  onScrollNav();
+
+  /* menú */
+  var menu = $('#menu');
+  var openBtn = $('#menuOpen');
+  function setMenu(open) {
+    menu.classList.toggle('is-open', open);
+    menu.setAttribute('aria-hidden', String(!open));
+    openBtn.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('is-locked', open);
+  }
+  openBtn.addEventListener('click', function () { setMenu(true); });
+  $('#menuClose').addEventListener('click', function () { setMenu(false); });
+  $$('#menu a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+  /* reveal */
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-in');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }) : null;
+
+  function observe(el, delay) {
+    if (!el) return;
+    if (!io) { el.classList.add('is-in'); return; }
+    if (delay) el.style.setProperty('--d', delay + 's');
+    io.observe(el);
+  }
+
+  /* parallax */
+  var px = $$('[data-parallax]');
+  function onParallax() {
+    var vh = window.innerHeight;
+    px.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) return;
+      var speed = parseFloat(el.dataset.parallax) || 0.1;
+      var off = (r.top + r.height / 2 - vh / 2) * -speed;
+      el.style.setProperty('transform', 'translate3d(0,' + off.toFixed(2) + 'px,0)');
+    });
+    var aboutImg = $('#aboutImg');
+    if (aboutImg) {
+      var ra = aboutImg.getBoundingClientRect();
+      if (ra.bottom > 0 && ra.top < vh) {
+        var p = ra.top / vh;
+        aboutImg.style.transform = 'scale(1.15) translate3d(0,' + (p * 26).toFixed(2) + 'px,0)';
+      }
+    }
+    var tl = $('#timeline');
+    var bar = $('#timelineBar');
+    if (tl && bar) {
+      var rt = tl.getBoundingClientRect();
+      var total = rt.height;
+      var passed = Math.min(Math.max(-rt.top + vh * 0.55, 0), total);
+      bar.style.transform = 'scaleY(' + (passed / total).toFixed(4) + ')';
+    }
+  }
+  if (!reduce) {
+    var raf = null;
+    window.addEventListener('scroll', function () {
+      if (raf) return;
+      raf = requestAnimationFrame(function () { onParallax(); raf = null; });
+    }, { passive: true });
+    onParallax();
+  }
+
+  /* datos */
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m];
+    });
+  }
+
+  fetch('data/artista.json')
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+    .then(function (data) {
+      renderWorks(data);
+      renderBio(data);
+      renderTimeline(data);
+      renderExpos(data);
+      renderPress(data);
+      renderContact(data);
+      onParallax();
+    })
+    .catch(function (err) {
+      console.warn('No se pudo cargar data/artista.json', err);
+      $('#works').innerHTML = '<p class="eyebrow">Contenido no disponible. Sirve el sitio desde un servidor local o GitHub Pages.</p>';
+    });
+
+  function renderWorks(data) {
+    var box = $('#works');
+    var works = (data.works || []).filter(function (w) { return w.image && !w.hidden; }).slice(0, 10);
+    var spans = [7, 5, 5, 7, 7, 5, 5, 7, 6, 6];
+    box.innerHTML = works.map(function (w, i) {
+      var shape = w.shape === 'wide' ? ' work--wide' : '';
+      return '<article class="work' + shape + '" data-reveal style="--span:' + (spans[i] || 6) + '">' +
+        '<div class="work__media">' +
+          '<span class="work__no">' + String(i + 1).padStart(2, '0') + '</span>' +
+          '<img src="' + esc(w.image) + '" alt="' + esc(w.alt || w.title) + '" loading="lazy" decoding="async">' +
+        '</div>' +
+        '<div class="work__cap">' +
+          '<div><h3>' + esc(w.title) + '</h3>' +
+          '<p>' + esc(w.technique || '') + (w.detail ? ' · ' + esc(w.detail) : '') + '</p></div>' +
+          '<span class="work__year">' + (w.year ? esc(w.year) : '') + '</span>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+    $$('.work', box).forEach(function (el, i) { observe(el, (i % 3) * 0.07); });
+  }
+
+  function renderBio(data) {
+    var box = $('#bio');
+    box.innerHTML = (data.artist.longBio || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+    $$('p', box).forEach(function (p, i) {
+      p.setAttribute('data-reveal', '');
+      p.style.setProperty('--d', (i * 0.05) + 's');
+      observe(p);
+    });
+  }
+
+  function renderTimeline(data) {
+    var box = $('#timeline');
+    box.innerHTML = '<div class="timeline__bar" id="timelineBar"></div>' + (data.timeline || []).map(function (t) {
+      return '<div class="tl" data-reveal>' +
+        '<span class="tl__year">' + esc(t.year) + '</span>' +
+        '<p class="tl__text">' + esc(t.text) + '</p>' +
+      '</div>';
+    }).join('');
+    $$('.tl', box).forEach(function (el, i) { observe(el, Math.min(i * 0.03, 0.24)); });
+  }
+
+  function renderExpos(data) {
+    var box = $('#expos');
+    var items = (data.exhibitions || []).slice().sort(function (a, b) { return (b.year || 0) - (a.year || 0); });
+    box.innerHTML = items.map(function (e) {
+      return '<article class="expo" data-reveal>' +
+        '<span class="expo__year">' + (e.year || '—') + '</span>' +
+        '<span class="expo__title">' + esc(e.title) + '</span>' +
+        '<span class="expo__venue">' + esc(e.venue) + (e.city ? ', ' + esc(e.city) : '') + '</span>' +
+        '<span class="expo__type">' + esc(e.type) + '</span>' +
+      '</article>';
+    }).join('');
+    $$('.expo', box).forEach(function (el, i) { observe(el, Math.min(i * 0.04, 0.2)); });
+  }
+
+  function renderPress(data) {
+    var box = $('#press');
+    box.innerHTML = (data.press || []).map(function (p) {
+      return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener" data-reveal>' +
+        '<span><h3>' + esc(p.title) + '</h3>' +
+        '<p>' + esc(p.outlet) + (p.author ? ' · ' + esc(p.author) : '') + '</p></span>' +
+        '<small>' + esc(p.date) + '</small>' +
+      '</a>';
+    }).join('');
+    $$('a', box).forEach(function (el, i) { observe(el, Math.min(i * 0.03, 0.18)); });
+  }
+
+  function renderContact(data) {
+    var link = $('[data-contact]');
+    var email = data.site && data.site.contact ? data.site.contact.email : null;
+    if (email && link) {
+      link.href = 'mailto:' + email;
+      link.textContent = 'Escribir';
+      link.hidden = false;
+    }
+  }
+
+  /* anchors */
+  $$('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var id = a.getAttribute('href');
+      if (!id || id.length < 2) return;
+      var el = document.querySelector(id);
+      if (!el) return;
+      e.preventDefault();
+      var y = el.getBoundingClientRect().top + window.scrollY - 70;
+      window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
+})();
