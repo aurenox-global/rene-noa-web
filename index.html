@@ -5,265 +5,272 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>René Alejandro Noa — Escultor</title>
 <meta name="description" content="René Alejandro Noa García (Santiago de Cuba, 1987). Escultor. Bronce a la cera perdida, fe, isla y memoria.">
-<meta name="theme-color" content="#efece3">
 <meta property="og:title" content="René Alejandro Noa — Escultor">
-<meta property="og:description" content="Bronce a la cera perdida. Fe, isla y memoria. Sitio oficial del escultor cubano René Alejandro Noa García.">
+<meta property="og:description" content="Bronce a la cera perdida. Fe, isla y memoria. Sitio del escultor cubano René Alejandro Noa García.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/obra-en-busca-de-arturo.jpeg">
+<meta property="og:image" content="assets/assets/img/obra-nuevas/obra-en-busca-de-arturo.jpeg">
+<meta name="theme-color" content="#f7f5ee">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500;600&family=Playwrite+US+Modern:wght@300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"René Alejandro Noa García",
-  "alternateName":"René Alejandro Noa",
-  "birthDate":"1987",
-  "birthPlace":"Santiago de Cuba, Cuba",
-  "jobTitle":"Escultor",
-  "nationality":"Cubana",
-  "knowsAbout":["Escultura","Bronce a la cera perdida","Arte contemporáneo cubano"],
-  "alumniOf":"Academia de Artes Plásticas José Joaquín Tejada"
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Caveat:wght@400;500&family=Funnel+Display:wght@300;400;500&family=Playwrite+US+Modern:wght@300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- apertura -->
-<div class="opening" id="opening" aria-hidden="true">
-  <div class="opening__col"><img src="assets/img/obra-en-busca-de-arturo.jpeg" alt=""></div>
-  <div class="opening__col"><img src="assets/img/retrato-poster-iluminame-madre.jpg" alt=""></div>
-  <div class="opening__col"><img src="assets/img/obra-reflejos.jpeg" alt=""></div>
-  <div class="opening__col"><img src="assets/img/obra-el-arca.jpeg" alt=""></div>
-  <div class="opening__col"><img src="assets/img/retrato-galeria.jpg" alt=""></div>
-  <div class="opening__word"><span>René Noa</span></div>
-</div>
-
 <header class="nav" id="nav">
-  <a class="nav__brand" href="#inicio">RENÉ NOA <i data-i18n="brand">escultor</i></a>
-  <nav class="nav__links" aria-label="Principal">
-    <a href="#obra" data-i18n="nav.works">Obra</a>
-    <a href="#proceso" data-i18n="nav.process">Proceso</a>
-    <a href="#galeria" data-i18n="nav.gallery">Galería</a>
-    <a href="#sobre" data-i18n="nav.about">Sobre</a>
-    <a href="#trayectoria" data-i18n="nav.career">Trayectoria</a>
-    <a href="#exposiciones" data-i18n="nav.exhibitions">Exposiciones</a>
-    <a href="#prensa" data-i18n="nav.press">Prensa</a>
-    <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+  <a class="brand" href="#top">René Noa</a>
+  <nav class="nav__links">
+    <a href="#obra">obra</a>
+    <a href="#proceso">proceso</a>
+    <a href="#sobre">sobre</a>
+    <a href="#trayectoria">trayectoria</a>
+    <a href="#exposiciones">exposiciones</a>
+    <a href="#prensa">prensa</a>
+    <a href="#galeria">galería</a>
   </nav>
-  <div class="lang" role="group" aria-label="Idioma / Language">
-    <button type="button" data-set-lang="es" class="is-on">ES</button><span>/</span><button type="button" data-set-lang="en">EN</button>
-  </div>
-  <button class="nav__toggle" id="menuOpen" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+  <div class="lang"><button type="button" data-lang="es" class="is-on">ES</button><span>/</span><button type="button" data-lang="en">EN</button></div>
+  <a class="btn btn--line" href="#contacto">Hablemos</a>
+  <button class="burger" id="burger" aria-label="Menú"><span></span></button>
 </header>
 
-<div class="menu" id="menu" aria-hidden="true">
+<div class="menu" id="menu">
   <button class="menu__close" id="menuClose">Cerrar</button>
-  <nav aria-label="Menú móvil">
-    <a href="#obra" data-i18n="nav.works">Obra</a>
-    <a href="#proceso" data-i18n="nav.process">Proceso</a>
-    <a href="#galeria" data-i18n="nav.gallery">Galería</a>
-    <a href="#sobre" data-i18n="nav.about">Sobre</a>
-    <a href="#trayectoria" data-i18n="nav.career">Trayectoria</a>
-    <a href="#exposiciones" data-i18n="nav.exhibitions">Exposiciones</a>
-    <a href="#prensa" data-i18n="nav.press">Prensa</a>
-    <a href="#contacto" data-i18n="nav.contact">Contacto</a>
-  </nav>
-  <div class="menu__lang">
-    <button type="button" data-set-lang="es">ES</button><span>/</span><button type="button" data-set-lang="en">EN</button>
-  </div>
+  <a href="#obra">Obra</a>
+  <a href="#proceso">Proceso</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#trayectoria">Trayectoria</a>
+  <a href="#exposiciones">Exposiciones</a>
+  <a href="#prensa">Prensa</a>
+  <a href="#galeria">Galería</a>
+  <a href="#contacto">Contacto</a>
+  <div class="lang lang--menu"><button type="button" data-lang="es" class="is-on">ES</button><span>/</span><button type="button" data-lang="en">EN</button></div>
 </div>
 
-<main>
+<main id="top">
+
   <!-- hero -->
-  <section class="hero" id="inicio">
+  <section class="hero hero--type">
     <div class="hero__top">
-      <p class="eyebrow" data-i18n="hero.place">Santiago de Cuba · 1987</p>
-      <p class="eyebrow" data-i18n="hero.disc">Escultura · Bronce a la cera perdida</p>
+      <span class="note">Santiago de Cuba · 1987</span>
+      <span class="note">Escultura · Bronce a la cera perdida</span>
     </div>
 
-    <div class="hero__word" aria-hidden="true">fe</div>
-
-    <div class="hero__title">
-      <h1>
-        <span class="hero__line"><span>René</span></span>
-        <span class="hero__line"><span>Alejandro</span></span>
-        <span class="hero__line"><span>Noa <em data-i18n="hero.sculptor">escultor</em></span></span>
-      </h1>
-    </div>
+    <h1>René<br>Alejandro<br>Noa <em>escultor</em></h1>
 
     <div class="hero__foot">
-      <p data-i18n="hero.foot">Bronce, cera y fe. Un oficio antiguo para hablar de la isla, sus devociones y sus partidas.</p>
-      <a class="hero__scroll" href="#obra"><span data-i18n="hero.cta">Ver obra</span><i></i></a>
-      <p class="hero__meta" data-i18n="hero.meta"><strong>Gran Premio</strong>III Salón de Arte Contemporáneo<br>René Valdés Cedeño · 2025</p>
+      <p>Bronce, cera y fe. Un oficio antiguo para hablar de la isla, sus devociones y sus partidas.</p>
+      <a class="hero__scroll" href="#obra">Ver obra<i></i></a>
+      <p class="hero__award"><strong>Gran Premio</strong> III Salón de Arte Contemporáneo<br>René Valdés Cedeño · 2025</p>
     </div>
   </section>
-
-  <!-- marquesina -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee__track" data-i18n="marquee">
-      <span>Cera perdida</span><span>Bronce</span><span>Espiritualidad</span><span>Identidad</span><span>Memoria</span><span>Emigración</span><span>Santiago de Cuba</span><span>Cera perdida</span><span>Bronce</span><span>Espiritualidad</span><span>Identidad</span><span>Memoria</span><span>Emigración</span><span>Santiago de Cuba</span>
-    </div>
-  </div>
 
   <!-- obra -->
-  <section class="section" id="obra">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="obra.h">Obra</h2>
-      <p data-i18n="obra.p">Esculturas e instalaciones. Una selección de piezas realizadas entre 2022 y 2025.</p>
+  <section class="shop" id="obra">
+    <div class="shop__head">
+      <h2>Obra</h2>
+      <p>Piezas únicas. Bronce a la cera perdida, del taller al sala.</p>
     </div>
-    <div class="works" id="works"><!-- render --></div>
+    <div class="rail" id="rail"></div>
+    <div class="rail__nav">
+      <button id="prev" aria-label="Anterior">←</button>
+      <button id="next" aria-label="Siguiente">→</button>
+      <span>Desliza · 07 piezas</span>
+    </div>
   </section>
-
 
   <!-- proceso -->
-  <section class="section" id="proceso">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="process.h">Proceso</h2>
-      <p data-i18n="process.p">Del boceto a la pátina. Cuatro pasos y un solo bronce.</p>
+  <section class="process" id="proceso">
+    <div class="process__media">
+      <figure class="is-on"><img src="assets/img/galeria/g130.jpg" alt="Pieza de bronce, detalle"></figure>
+      <figure><img src="assets/img/galeria/g005.jpg" alt="Pieza de bronce, detalle"></figure>
+      <figure><img src="assets/img/galeria/g136.jpg" alt="Pieza de bronce, detalle"></figure>
+      <figure><img src="assets/img/galeria/g003.jpg" alt="Pieza de bronce, detalle"></figure>
     </div>
-    <ol class="steps">
-      <li class="step" data-reveal style="--d:.05s">
-        <span class="step__num">01</span>
-        <h3 data-i18n="step1.h">Modelado</h3>
-        <p data-i18n="step1.p">La pieza nace en cera, construida a mano hasta el último pliegue del rostro.</p>
-        <span class="step__meta" data-i18n="step1.m">cera · semanas</span>
-      </li>
-      <li class="step" data-reveal style="--d:.15s">
-        <span class="step__num">02</span>
-        <h3 data-i18n="step2.h">Molde</h3>
-        <p data-i18n="step2.p">La cera se recubre de refractario y se cuece: la cera se va, queda el hueco exacto.</p>
-        <span class="step__meta" data-i18n="step2.m">cera perdida</span>
-      </li>
-      <li class="step" data-reveal style="--d:.25s">
-        <span class="step__num">03</span>
-        <h3 data-i18n="step3.h">Colada</h3>
-        <p data-i18n="step3.p">El bronce funde a más de mil grados y ocupa el molde. Después, enfriar sin prisa.</p>
-        <span class="step__meta" data-i18n="step3.m">bronce · 1.100 °C</span>
-      </li>
-      <li class="step" data-reveal style="--d:.35s">
-        <span class="step__num">04</span>
-        <h3 data-i18n="step4.h">Pátina</h3>
-        <p data-i18n="step4.p">Limpieza, soldadura y pátina al fuego. El color final se decide pieza a pieza.</p>
-        <span class="step__meta" data-i18n="step4.m">acabado · firma</span>
-      </li>
-    </ol>
+    <div class="process__body">
+      <p class="note">El oficio</p>
+      <h2>Cuatro pasos,<br>un solo bronce.</h2>
+      <div class="steps">
+        <article class="step is-on" data-step="0"><span class="step__n">01</span><h3>Modelado</h3><p>La pieza nace en cera, construida a mano hasta el último pliegue del rostro.</p><span class="step__meta">cera · semanas</span></article>
+        <article class="step" data-step="1"><span class="step__n">02</span><h3>Molde</h3><p>La cera se recubre de refractario y se cuece: la cera se va, queda el hueco exacto.</p><span class="step__meta">cera perdida</span></article>
+        <article class="step" data-step="2"><span class="step__n">03</span><h3>Colada</h3><p>El bronce funde a más de mil grados y ocupa el molde. Después, enfriar sin prisa.</p><span class="step__meta">bronce · 1.100 °C</span></article>
+        <article class="step" data-step="3"><span class="step__n">04</span><h3>Pátina</h3><p>Limpieza, soldadura y pátina al fuego. El color final se decide pieza a pieza.</p><span class="step__meta">acabado · firma</span></article>
+      </div>
+    </div>
   </section>
-
 
   <!-- banda de sala -->
-  <section class="band" aria-label="La obra en sala">
+  <section class="band" id="banda" aria-label="La obra en sala">
     <img src="assets/img/sala-iluminame-madre.jpg" alt="Sala de exposiciones con la obra de René Alejandro Noa" loading="lazy" data-parallax="0.08">
     <div class="band__cap">
-      <span class="eyebrow" data-i18n="band.k">En sala</span>
-      <p data-i18n="band.p">Bronce, cera y fuego. La obra como cuerpo.</p>
+      <p class="note">En sala</p>
+      <p>Bronce, cera y fuego. La obra como cuerpo.</p>
     </div>
   </section>
 
-  <!-- galería -->
-  <section class="section" id="galeria">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="gallery.h">Galería</h2>
-      <p data-i18n="gallery.p">Obra, detalles y vistas de sala. Toca una imagen para verla completa.</p>
+  <!-- materia -->
+  <section class="matter" id="materia">
+    <div class="matter__head">
+      <p class="note">La materia</p>
+      <h2>Tres materias.<br>Un mismo fuego.</h2>
     </div>
-    <figure class="gallery__video">
-      <video src="assets/video/reel-2026.mp4" poster="assets/img/galeria/poster.jpg" controls playsinline preload="metadata"></video>
-      <figcaption><span data-i18n="video.cap">Ilumíname Madre · exposición personal.</span> <a href="assets/video/reel-2026.mp4" target="_blank" rel="noopener" data-i18n="video.open">Abrir video</a></figcaption>
-    </figure>
-    <div class="gallery" id="gallery"><!-- render --></div>
+    <div class="rows">
+      <article class="row">
+        <span class="row__n">01</span>
+        <h3>Bronce</h3>
+        <p>La aleación que fija el gesto. Frío al tacto, cálido en la pátina, pesado como una decisión.</p>
+        <figure class="folder row__img"><img src="assets/img/galeria/g131.jpg" alt="Detalle de bronce"></figure>
+      </article>
+      <article class="row">
+        <span class="row__n">02</span>
+        <h3>Cera</h3>
+        <p>El material que se pierde para que quede el hueco: cada pieza destruye su propio molde.</p>
+        <figure class="folder row__img"><img src="assets/img/galeria/g021.jpg" alt="Detalle de cera y bronce"></figure>
+      </article>
+      <article class="row">
+        <span class="row__n">03</span>
+        <h3>Pátina</h3>
+        <p>El color se decide al final, con calor y paciencia. Ninguna pieza sale exactamente igual.</p>
+        <figure class="folder row__img"><img src="assets/img/galeria/g007.jpg" alt="Detalle de pátina"></figure>
+      </article>
+    </div>
   </section>
 
   <!-- sobre -->
   <section class="section" id="sobre">
     <div class="about">
-      <div class="about__media" data-reveal="fade">
+      <div class="about__media">
         <figure>
-          <img id="aboutImg" src="assets/img/retrato-galeria.jpg" alt="René Alejandro Noa junto a una de sus esculturas">
+          <img src="assets/img/retrato-galeria.jpg" alt="René Alejandro Noa junto a una de sus esculturas">
         </figure>
         <figcaption><span>René Alejandro Noa García</span><span>Santiago de Cuba</span></figcaption>
       </div>
       <div class="about__body">
-        <p class="eyebrow" data-reveal data-i18n="about.k">Trayectoria</p>
-        <h2 data-reveal style="--d:.05s" data-i18n="about.h">Un escultor que trabaja la fe como materia.</h2>
-        <div id="bio" data-reveal style="--d:.1s"></div>
-        <blockquote class="about__quote" data-reveal>
-          <span data-i18n="about.quote">“Me atrae el tema de la Virgen porque representa a todos los cubanos.”</span>
-          <cite data-i18n="about.cite">Sierra Maestra, 2023</cite>
+        <p class="note">Trayectoria</p>
+        <h2>Un escultor que trabaja la fe como materia.</h2>
+        <p>René Alejandro Noa García nació en Santiago de Cuba en 1987 y se graduó en 2006 en la Academia de Artes Plásticas José Joaquín Tejada. Su formación y su taller están ligados a la tradición escultórica del oriente cubano.</p>
+        <p>Su obra se articula en torno a la espiritualidad y la relación entre nación, identidad y fe. La Virgen de la Caridad del Cobre, Yemayá, los querubines, las velas y el mapa de la isla aparecen en piezas de bronce realizadas mediante la cera perdida, un oficio exigente y con pocos cultores en el panorama cubano actual.</p>
+        <p>En 2022 obtuvo el Premio Colateral del Consejo Provincial de las Artes Plásticas en el I Salón de Arte Contemporáneo por «La persistencia de la fe». En 2023 recibió el Gran Premio del II Salón Regional de Arte Contemporáneo por «En busca de Arturo», y en 2025 el Gran Premio del III Salón de Arte Contemporáneo René Valdés Cedeño por una instalación.</p>
+        <p>Su primera muestra personal, «Ilumíname madre» (2024), se presentó en la Galería René Valdés Cedeño durante el Festival del Caribe. Le siguieron «Devociones» (2024, Casa Vitier García-Marruz, La Habana) y «Con la Isla a cuestas» (2025, Centro Provincial de Artes Plásticas de Holguín), donde amplió su discurso hacia la memoria y la emigración.</p>
+        <blockquote class="about__quote">
+          “Me atrae el tema de la Virgen porque representa a todos los cubanos.”
+          <cite>Sierra Maestra, 2023</cite>
         </blockquote>
-        <dl class="about__facts" data-reveal>
-          <div><dt data-i18n="about.birth">Nacimiento</dt><dd data-i18n="about.birthv">1987, Santiago de Cuba</dd></div>
-          <div><dt data-i18n="about.edu">Formación</dt><dd data-i18n="about.eduv">Academia José Joaquín Tejada, 2006</dd></div>
-          <div><dt data-i18n="about.tech">Técnica</dt><dd data-i18n="about.techv">Bronce a la cera perdida</dd></div>
+        <dl class="about__facts">
+          <div><dt>Nacimiento</dt><dd>1987, Santiago de Cuba</dd></div>
+          <div><dt>Formación</dt><dd>Academia José Joaquín Tejada, 2006</dd></div>
+          <div><dt>Técnica</dt><dd>Bronce a la cera perdida</dd></div>
         </dl>
       </div>
     </div>
   </section>
 
   <!-- trayectoria -->
-  <section class="section" id="trayectoria">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="career.h">Trayectoria</h2>
-      <p data-i18n="career.p">Premios, exposiciones y hitos de una carrera que empezó en 2006 y no ha dejado de crecer.</p>
+  <section class="timeline-section" id="trayectoria">
+    <div class="section__head">
+      <div><p class="note">Trayectoria</p><h2>Trayectoria</h2></div>
+      <p>Premios, exposiciones y hitos de una carrera que empezó en 2006.</p>
     </div>
-    <div class="timeline" id="timeline">
-      <div class="timeline__bar" id="timelineBar"></div>
-    </div>
+    <ol class="timeline">
+      <li class="tl"><span class="tl__year">1987</span><i class="tl__dot"></i><p>Nace en Santiago de Cuba.</p></li>
+      <li class="tl"><span class="tl__year">2006</span><i class="tl__dot"></i><p>Se gradúa en la Academia de Artes Plásticas José Joaquín Tejada.</p></li>
+      <li class="tl"><span class="tl__year">2022</span><i class="tl__dot"></i><p>Premio Colateral del Consejo Provincial de Artes Plásticas en el I Salón de Arte Contemporáneo por «La persistencia de la fe».</p></li>
+      <li class="tl tl--award"><span class="tl__year">2023</span><i class="tl__dot"></i><p><strong>Gran Premio</strong> del II Salón Regional de Arte Contemporáneo por «En busca de Arturo».</p></li>
+      <li class="tl"><span class="tl__year">2024</span><i class="tl__dot"></i><p>Primera muestra personal: «Ilumíname madre», Galería René Valdés Cedeño, Festival del Caribe.</p></li>
+      <li class="tl"><span class="tl__year">2024</span><i class="tl__dot"></i><p>«Devociones», junto a Silvia Rodríguez Rivero, Casa Vitier García-Marruz, La Habana.</p></li>
+      <li class="tl"><span class="tl__year">2025</span><i class="tl__dot"></i><p>«Con la Isla a cuestas», Centro Provincial de Artes Plásticas de Holguín.</p></li>
+      <li class="tl tl--award"><span class="tl__year">2025</span><i class="tl__dot"></i><p><strong>Gran Premio</strong> del III Salón de Arte Contemporáneo René Valdés Cedeño.</p></li>
+    </ol>
   </section>
+
 
   <!-- exposiciones -->
   <section class="section" id="exposiciones">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="expo.h">Exposiciones</h2>
-      <p data-i18n="expo.p">Individuales y colectivas. Del Festival del Caribe a La Habana y Holguín.</p>
+    <div class="section__head">
+      <div><p class="note">Individuales y colectivas</p><h2>Exposiciones</h2></div>
+      <p>Del Festival del Caribe a La Habana y Holguín.</p>
     </div>
-    <div class="expos" id="expos"></div>
+    <div class="expos">
+      <article class="expo"><span class="expo__year">2024</span><span class="expo__title">Ilumíname madre</span><span class="expo__venue">Galería René Valdés Cedeño, Santiago de Cuba</span><span class="expo__type">individual</span></article>
+      <article class="expo"><span class="expo__year">2024</span><span class="expo__title">Devociones</span><span class="expo__venue">Casa Vitier García-Marruz, La Habana</span><span class="expo__type">colectiva</span></article>
+      <article class="expo"><span class="expo__year">2025</span><span class="expo__title">Con la Isla a cuestas</span><span class="expo__venue">Centro Provincial de Artes Plásticas, Holguín</span><span class="expo__type">individual</span></article>
+      <article class="expo"><span class="expo__year">—</span><span class="expo__title">La súplica (serie)</span><span class="expo__venue">Santiago de Cuba</span><span class="expo__type">serie</span></article>
+    </div>
   </section>
 
   <!-- prensa -->
   <section class="section" id="prensa">
-    <div class="section__head" data-reveal>
-      <h2 data-i18n="press.h">Prensa</h2>
-      <p data-i18n="press.p">Lo que se ha escrito sobre su obra en medios cubanos.</p>
+    <div class="section__head">
+      <div><p class="note">Lo que se ha escrito</p><h2>Prensa</h2></div>
+      <p>Lo que se ha escrito sobre su obra en medios cubanos.</p>
     </div>
-    <div class="press" id="press"></div>
+    <div class="press">
+      <a href="https://www.acn.cu/cultura/artista-visual-santiaguero-gana-iii-salon-de-arte-contemporaneo" target="_blank" rel="noopener"><span><h3>Artista visual santiaguero gana III Salón de Arte Contemporáneo</h3><p>ACN</p></span><small>2025</small></a>
+      <a href="https://www.acn.cu/cultura/potencian-desde-holguin-el-intercambio-artistico-entre-provincias" target="_blank" rel="noopener"><span><h3>Potencian desde Holguín el intercambio artístico entre provincias</h3><p>ACN</p></span><small>2025</small></a>
+      <a href="https://www.lajiribilla.cu/iluminaciones-escultoricas-de-rene-noa-garcia/" target="_blank" rel="noopener"><span><h3>Iluminaciones escultóricas de René Noa García</h3><p>La Jiribilla</p></span><small>2024</small></a>
+      <a href="https://www.lajiribilla.cu/esa-luz-que-nos-nace-del-alma/" target="_blank" rel="noopener"><span><h3>Esa luz que nos nace del alma</h3><p>La Jiribilla</p></span><small>2025</small></a>
+      <a href="https://sierramaestra.cu/index.php/ar/titulares/item/8444-dos-virgenes-en-el-exito-de-rene-alejandro" target="_blank" rel="noopener"><span><h3>Dos Vírgenes en el éxito de René Alejandro</h3><p>Sierra Maestra</p></span><small>2023</small></a>
+      <a href="https://www.radioenciclopedia.cu/exposicion-devociones-celebra-el-primer-aniversario-de-la-casa-vitier-garcia-marruz-13122024/" target="_blank" rel="noopener"><span><h3>Exposición Devociones celebra el primer aniversario de la Casa Vitier García-Marruz</h3><p>Radio Enciclopedia</p></span><small>2024</small></a>
+      <a href="https://oncubanews.com/cartelera/cartelera-artes-visuales/devociones-de-silvia-rodriguez-rivero-y-rene-alejandro-noa/" target="_blank" rel="noopener"><span><h3>«Devociones» de Silvia Rodríguez Rivero y René Alejandro Noa</h3><p>OnCubaNews</p></span><small>2024</small></a>
+    </div>
   </section>
+
+  <!-- galería -->
+  <section class="section" id="galeria">
+    <div class="section__head">
+      <div><p class="note">Detalles y sala</p><h2>Galería</h2></div>
+      <p>Obra, detalles y vistas de sala. Toca una imagen para verla completa.</p>
+    </div>
+    <figure class="gallery__video">
+      <video src="assets/video/reel-2026.mp4" poster="assets/img/galeria/poster.jpg" controls playsinline preload="metadata"></video>
+      <figcaption>Ilumíname Madre · exposición personal. <a href="assets/video/reel-2026.mp4" target="_blank" rel="noopener">Abrir video</a></figcaption>
+    </figure>
+    <div class="masonry" id="masonry"></div>
+  </section>
+
+  <!-- preguntas -->
+  <section class="faq" id="preguntas">
+    <div class="faq__head">
+      <p class="note">Antes de escribir</p>
+      <h2>Preguntas<br>frecuentes</h2>
+    </div>
+    <div class="faq__list">
+      <details><summary>¿Trabajas por encargo?<i>+</i></summary><p>Sí. Cada pieza se conversa antes de empezar: tema, tamaño y presupuesto. El proceso completo puede tomar varias semanas.</p></details>
+      <details><summary>¿Dónde se puede ver la obra?<i>+</i></summary><p>En la Galería René Valdés Cedeño (Santiago de Cuba) y en las exposiciones anunciadas en Instagram.</p></details>
+      <details><summary>¿Qué técnica utilizas?<i>+</i></summary><p>Bronce a la cera perdida, con acabados de orfebrería. También trabajo ensamblaje e instalación.</p></details>
+      <details><summary>¿Haces envíos?<i>+</i></summary><p>Depende de la pieza y del destino. Escríbeme por Instagram y lo vemos caso por caso.</p></details>
+    </div>
+  </section>
+
+  <!-- contacto -->
+  <section class="contact" id="contacto">
+    <p class="note">Contacto</p>
+    <h2>Hablemos<br>de bronce.</h2>
+    <p class="contact__sub">Para adquisiciones, exposiciones, colaboraciones y prensa. El taller está en Santiago de Cuba.</p>
+    <div class="contact__links">
+      <a class="btn btn--solid" href="https://www.instagram.com/noartbronze/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="btn btn--ghost" href="https://www.facebook.com/share/1CB4GuqSNr/" target="_blank" rel="noopener">Facebook ↗</a>
+      <a class="btn btn--ghost" href="#obra">Ver obra</a>
+      <a class="btn btn--ghost" href="#top">Volver arriba ↑</a>
+    </div>
+  </section>
+
 </main>
 
-<!-- contacto -->
-<section class="contact" id="contacto">
-  <p class="eyebrow" style="color:rgba(239,236,227,.55)" data-reveal data-i18n="contact.k">Contacto</p>
-  <h2 class="contact__big" data-reveal data-i18n="contact.h">Hablemos de bronce.</h2>
-  <div class="contact__grid">
-    <p data-reveal data-i18n="contact.p">Para adquisiciones, exposiciones, colaboraciones y prensa. El taller está en Santiago de Cuba.</p>
-    <div class="contact__links" data-reveal>
-      <a href="#" data-contact hidden data-i18n="contact.write">Escribir</a>
-      <a href="#" data-instagram target="_blank" rel="noopener" hidden>Instagram</a>
-      <a href="#" data-facebook target="_blank" rel="noopener" hidden>Facebook</a>
-      <a href="#obra" data-i18n="contact.works">Ver obra</a>
-      <a href="#inicio" data-i18n="contact.top">Volver arriba</a>
-    </div>
-  </div>
-</section>
 <footer class="footer">
   <span>© <span id="year"></span> René Alejandro Noa García</span>
-  <span data-i18n="footer.role">Escultura · Santiago de Cuba</span>
+  <span>Sitio oficial · Bronce a la cera perdida</span>
 </footer>
 
-<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Galería">
-  <button class="lb__close" id="lbClose" aria-label="Cerrar">Cerrar</button>
-  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Anterior">←</button>
-  <figure class="lb__fig">
-    <img id="lbImg" alt="">
-    <figcaption id="lbCap"></figcaption>
-  </figure>
-  <button class="lb__nav lb__next" id="lbNext" aria-label="Siguiente">→</button>
-  <div class="lb__count" id="lbCount"></div>
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb__close" id="lbClose">Cerrar</button>
+  <button class="lb__prev" id="lbPrev">←</button>
+  <img id="lbImg" alt="">
+  <button class="lb__next" id="lbNext">→</button>
+  <span class="lb__count" id="lbCount"></span>
 </div>
 
-<script src="assets/js/i18n.js" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
