@@ -1,75 +1,60 @@
 # René Alejandro Noa — sitio
 
 Sitio del escultor cubano **René Alejandro Noa García** (Santiago de Cuba, 1987).
+Publicado en GitHub Pages: https://aurenox-global.github.io/rene-noa-web/
 
-Referencia visual y de movimiento: [Hatter M5 de Mobirise](https://mobirise.com/extensions/hatterm5/). Se adaptaron sus recursos: apertura en columnas, máscaras de texto, revelados al hacer scroll, parallax y marquesina.
+Referencia de movimiento: Hatter M5 de Mobirise (apertura en columnas, máscaras de texto, revelados al scroll, parallax).
 
 ## Ver en local
 
 ```bash
 cd ReneWeb
 python3 -m http.server 8080
-# abrir http://localhost:8080
+# http://localhost:8080/
 ```
-
-No abras `index.html` con doble clic: el sitio carga `data/artista.json` por fetch y necesita un servidor.
 
 ## Estructura
 
 ```
 ReneWeb/
-├─ index.html
+├─ index.html          # página principal
+├─ galeria.html        # galería completa (55 imágenes + visor)
+├─ style.css           # estilos del sitio
+├─ app.js              # obras, revelados, visor y menú
+├─ i18n.js             # textos ES/EN
 ├─ assets/
-│  ├─ css/site.css
-│  ├─ js/site.js
-│  └─ img/            # retratos, obras y vistas de sala
-├─ data/artista.json  # contenido editable del sitio
-├─ raw/               # HTML de prensa (local, no se publica)
-└─ README.md
+│  ├─ img/             # retratos, obra y galería
+│  │  ├─ obra-nuevas/  # 7 obras de bronce (obra-1…7)
+│  │  └─ galeria/      # 55 imágenes + poster del vídeo
+│  └─ video/reel-2026.mp4
+├─ data/artista.json   # contenido de la primera versión (histórico)
+├─ raw/                # HTML de prensa (no se publica)
+└─ webtestlocal/, webtestmix/  # prototipos locales, ignorados por git
 ```
 
 ## Editar contenido
 
-Todo el contenido vive en `data/artista.json`:
+- **Obras**: array `works` al inicio de `app.js` (título, año, técnica, imagen, nota).
+- **Textos de secciones**: directamente en `index.html`.
+- **Traducciones**: `i18n.js`.
+- **Galería**: `gallery` en `app.js` elige las 8 fotos de portada; el visor completo está en `galeria.html` con las 55 imágenes de `assets/img/galeria`.
 
-- `artist`: bio, formación, técnica, temas
-- `works`: fichas de obra (título, año, técnica, imagen, alt, `shape`)
-- `timeline`, `exhibitions`, `awards`, `press`
-- `site.contact.email`: si se rellena, aparece el botón “Escribir”
+## Publicar
 
-Para añadir una obra: copia la imagen en `assets/img/`, añade un objeto a `works` y usa `shape: "wide"` si es horizontal.
+```bash
+git add -A && git commit -m "…" && git push
+```
 
-## Animaciones
-
-- Apertura en cinco columnas con cortina y escalonado.
-- Titular del hero con máscaras de línea.
-- Aparición de obras con `clip-path`, escala y `IntersectionObserver`.
-- Parallax en el retrato del hero y en la sección “Sobre”.
-- Línea de tiempo que se dibuja con el scroll.
-- Marquesina infinita y menú móvil a pantalla completa.
-
-Respeta `prefers-reduced-motion`.
-
-## Imágenes
-
-14 imágenes de prensa/cortesía, documentadas en `images` del JSON con crédito y fuente. **No están autorizadas para uso público**: hay que pedir permiso al artista y a los fotógrafos antes de publicar.
+GitHub Pages sirve la raíz de `master`.
 
 ## Pendiente
 
-- Contacto y redes oficiales.
-- Títulos y años de varias piezas sin datar.
+- Títulos y años reales de las 7 obras nuevas (ahora “Bronce I–VII”).
+- Correo profesional para el botón de contacto (ahora solo Instagram/Facebook).
 - Título de la instalación premiada en 2025.
-- Originales en alta resolución.
+- Autorización de uso de las imágenes de prensa (artista y fotógrafos).
+- Originales en alta resolución para hero y fichas.
 
-## Galería y redes
+## Imágenes
 
-- Galería masonry con 55 imágenes en `assets/img/galeria` y visor a pantalla completa (teclado, swipe, contador).
-- Video del taller en `assets/video/reel.mp4`.
-- Enlaces oficiales: Instagram `@noartbronze` y Facebook.
-- Todas las imágenes llevan bordes redondeados y se adaptan a PC y móvil.
-
-## Idioma
-
-- Selector ES / EN en la cabecera (y en el menú móvil).
-- Traduce textos estáticos y contenido del JSON (bio, obra, trayectoria, exposiciones, prensa).
-- Guarda la preferencia en localStorage y admite el parámetro lang=en.
+Las 14 imágenes de prensa están documentadas en `data/artista.json` con crédito y fuente. **No están autorizadas para uso público** hasta confirmar permisos.

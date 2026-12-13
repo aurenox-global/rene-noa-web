@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aurenox-global.github.io/rene-noa-web/sitemap.xml
